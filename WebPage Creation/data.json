@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Frontend Development",
+    "description": "Learn HTML, CSS, JavaScript and UI fundamentals.",
+    "price": "Free"
+  },
+  {
+    "title": "Backend Development",
+    "description": "Understand Node.js, Express and databases.",
+    "price": "₹999"
+  },
+  {
+    "title": "Full Stack Program",
+    "description": "End-to-end web development with projects.",
+    "price": "₹1999"
+  }
+]
